@@ -1,0 +1,20 @@
+# Table of contents for the Jupyter Book
+format: jb-book
+root: intro
+parts:
+  - caption: Weekly phase reports
+    chapters:
+      - file: pages/phase1_proposal
+      - file: pages/phase2_data
+      - file: pages/phase3_model
+      - file: pages/phase4_results
+  - caption: Final case study
+    chapters:
+      - file: pages/phase5_final_report
+  - caption: Code
+    chapters:
+      - file: notebooks/fsl_cnn_walkthrough
+      - file: pages/reproducibility
+  - caption: Back matter
+    chapters:
+      - file: pages/references

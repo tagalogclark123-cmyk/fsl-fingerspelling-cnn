@@ -1,0 +1,11 @@
+# raw dataset (105 MB) - re-download with: python src/download_data.py
+data/raw/*.csv
+
+# build output
+_build/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

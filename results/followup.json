@@ -1,0 +1,289 @@
+{
+  "plain": {
+    "test_accuracy": 0.938,
+    "n_errors": 445,
+    "top_confusions": [
+      {
+        "true": "T",
+        "pred": "X",
+        "count": 45,
+        "share_of_true": 0.1815
+      },
+      {
+        "true": "M",
+        "pred": "S",
+        "count": 40,
+        "share_of_true": 0.1015
+      },
+      {
+        "true": "T",
+        "pred": "H",
+        "count": 38,
+        "share_of_true": 0.1532
+      },
+      {
+        "true": "Y",
+        "pred": "S",
+        "count": 38,
+        "share_of_true": 0.1145
+      },
+      {
+        "true": "H",
+        "pred": "G",
+        "count": 24,
+        "share_of_true": 0.055
+      },
+      {
+        "true": "U",
+        "pred": "R",
+        "count": 24,
+        "share_of_true": 0.0902
+      },
+      {
+        "true": "M",
+        "pred": "N",
+        "count": 21,
+        "share_of_true": 0.0533
+      },
+      {
+        "true": "N",
+        "pred": "T",
+        "count": 21,
+        "share_of_true": 0.0722
+      },
+      {
+        "true": "Q",
+        "pred": "M",
+        "count": 21,
+        "share_of_true": 0.128
+      },
+      {
+        "true": "V",
+        "pred": "R",
+        "count": 20,
+        "share_of_true": 0.0578
+      },
+      {
+        "true": "I",
+        "pred": "R",
+        "count": 19,
+        "share_of_true": 0.066
+      },
+      {
+        "true": "R",
+        "pred": "U",
+        "count": 17,
+        "share_of_true": 0.1181
+      }
+    ],
+    "per_class_f1_plain": {
+      "A": 1.0,
+      "B": 0.9977,
+      "C": 0.9968,
+      "D": 1.0,
+      "E": 0.99,
+      "F": 0.9611,
+      "G": 0.9417,
+      "H": 0.93,
+      "I": 0.9659,
+      "K": 0.9643,
+      "L": 0.9835,
+      "M": 0.8889,
+      "N": 0.9185,
+      "O": 0.9576,
+      "P": 0.983,
+      "Q": 0.8931,
+      "R": 0.6709,
+      "S": 0.8455,
+      "T": 0.7281,
+      "U": 0.9112,
+      "V": 0.9394,
+      "W": 1.0,
+      "X": 0.9047,
+      "Y": 0.9171
+    },
+    "train_result": {
+      "cfg": {
+        "epochs": 8,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.0,
+        "augment": false,
+        "use_bn": false,
+        "width": 32,
+        "noise": 0.0,
+        "patience": 100,
+        "seed": 42,
+        "tag": "plain"
+      },
+      "best_val_acc": 1.0,
+      "best_val_loss": 0.00017016915493142944,
+      "best_epoch": 7,
+      "epochs_run": 8,
+      "elapsed_sec": 909.6,
+      "n_params": 874232
+    }
+  },
+  "noise": {
+    "clean_test_accuracy": 1.0,
+    "robustness_final": {
+      "rotation": [
+        [
+          0.0,
+          0.9999
+        ],
+        [
+          10.0,
+          0.9983
+        ],
+        [
+          20.0,
+          0.9883
+        ],
+        [
+          30.0,
+          0.8224
+        ],
+        [
+          45.0,
+          0.231
+        ]
+      ],
+      "noise": [
+        [
+          0.0,
+          0.9999
+        ],
+        [
+          0.05,
+          0.872
+        ],
+        [
+          0.1,
+          0.3727
+        ],
+        [
+          0.2,
+          0.1108
+        ],
+        [
+          0.3,
+          0.0576
+        ]
+      ],
+      "brightness": [
+        [
+          -0.3,
+          0.9683
+        ],
+        [
+          -0.15,
+          0.999
+        ],
+        [
+          0.0,
+          0.9999
+        ],
+        [
+          0.15,
+          0.9975
+        ],
+        [
+          0.3,
+          0.9618
+        ]
+      ]
+    },
+    "robustness_noise_aug": {
+      "rotation": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          10.0,
+          0.9967
+        ],
+        [
+          20.0,
+          0.9805
+        ],
+        [
+          30.0,
+          0.792
+        ],
+        [
+          45.0,
+          0.2421
+        ]
+      ],
+      "noise": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.05,
+          0.9999
+        ],
+        [
+          0.1,
+          0.9954
+        ],
+        [
+          0.2,
+          0.7471
+        ],
+        [
+          0.3,
+          0.2988
+        ]
+      ],
+      "brightness": [
+        [
+          -0.3,
+          0.971
+        ],
+        [
+          -0.15,
+          0.999
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.15,
+          0.9996
+        ],
+        [
+          0.3,
+          0.9597
+        ]
+      ]
+    },
+    "train_result": {
+      "cfg": {
+        "epochs": 30,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.5,
+        "augment": true,
+        "use_bn": true,
+        "width": 32,
+        "noise": 0.1,
+        "patience": 6,
+        "seed": 42,
+        "tag": "noise"
+      },
+      "best_val_acc": 1.0,
+      "best_val_loss": 2.2232250813934478e-05,
+      "best_epoch": 28,
+      "epochs_run": 30,
+      "elapsed_sec": 956.2,
+      "n_params": 875128
+    }
+  }
+}

@@ -1,0 +1,51 @@
+epoch 01/30 | train loss 1.3776 acc 0.6026 | val loss 0.2571 acc 0.9578 | lr 1.0e-03 | 40s
+epoch 02/30 | train loss 0.4032 acc 0.8926 | val loss 0.0576 acc 0.9925 | lr 1.0e-03 | 41s
+epoch 03/30 | train loss 0.2171 acc 0.9400 | val loss 0.0138 acc 0.9995 | lr 1.0e-03 | 41s
+epoch 04/30 | train loss 0.1488 acc 0.9582 | val loss 0.0159 acc 0.9971 | lr 1.0e-03 | 39s
+epoch 05/30 | train loss 0.1175 acc 0.9679 | val loss 0.0079 acc 1.0000 | lr 1.0e-03 | 144s
+epoch 06/30 | train loss 0.0889 acc 0.9749 | val loss 0.0086 acc 0.9981 | lr 1.0e-03 | 89s
+epoch 07/30 | train loss 0.0717 acc 0.9792 | val loss 0.0113 acc 0.9964 | lr 1.0e-03 | 40s
+epoch 08/30 | train loss 0.0611 acc 0.9829 | val loss 0.0018 acc 1.0000 | lr 1.0e-03 | 40s
+epoch 09/30 | train loss 0.0613 acc 0.9820 | val loss 0.0020 acc 0.9995 | lr 1.0e-03 | 40s
+epoch 10/30 | train loss 0.0498 acc 0.9865 | val loss 0.0008 acc 0.9998 | lr 1.0e-03 | 40s
+epoch 11/30 | train loss 0.0455 acc 0.9860 | val loss 0.0015 acc 0.9995 | lr 1.0e-03 | 39s
+epoch 12/30 | train loss 0.0420 acc 0.9875 | val loss 0.0007 acc 0.9998 | lr 1.0e-03 | 38s
+epoch 13/30 | train loss 0.0404 acc 0.9882 | val loss 0.0005 acc 1.0000 | lr 1.0e-03 | 39s
+epoch 14/30 | train loss 0.0348 acc 0.9902 | val loss 0.0003 acc 1.0000 | lr 1.0e-03 | 43s
+epoch 15/30 | train loss 0.0379 acc 0.9885 | val loss 0.0038 acc 0.9998 | lr 1.0e-03 | 79s
+epoch 16/30 | train loss 0.0348 acc 0.9897 | val loss 0.0011 acc 1.0000 | lr 1.0e-03 | 81s
+epoch 17/30 | train loss 0.0329 acc 0.9910 | val loss 0.0030 acc 0.9993 | lr 5.0e-04 | 48s
+epoch 18/30 | train loss 0.0206 acc 0.9949 | val loss 0.0001 acc 1.0000 | lr 5.0e-04 | 40s
+epoch 19/30 | train loss 0.0164 acc 0.9963 | val loss 0.0001 acc 1.0000 | lr 5.0e-04 | 40s
+epoch 20/30 | train loss 0.0158 acc 0.9959 | val loss 0.0001 acc 1.0000 | lr 5.0e-04 | 39s
+epoch 21/30 | train loss 0.0140 acc 0.9970 | val loss 0.0000 acc 1.0000 | lr 5.0e-04 | 39s
+epoch 22/30 | train loss 0.0130 acc 0.9969 | val loss 0.0003 acc 1.0000 | lr 5.0e-04 | 39s
+epoch 23/30 | train loss 0.0145 acc 0.9960 | val loss 0.0001 acc 1.0000 | lr 5.0e-04 | 39s
+epoch 24/30 | train loss 0.0151 acc 0.9961 | val loss 0.0000 acc 1.0000 | lr 5.0e-04 | 40s
+epoch 25/30 | train loss 0.0128 acc 0.9970 | val loss 0.0003 acc 1.0000 | lr 5.0e-04 | 41s
+epoch 26/30 | train loss 0.0144 acc 0.9959 | val loss 0.0004 acc 0.9998 | lr 5.0e-04 | 50s
+epoch 27/30 | train loss 0.0126 acc 0.9970 | val loss 0.0001 acc 1.0000 | lr 2.5e-04 | 55s
+epoch 28/30 | train loss 0.0114 acc 0.9973 | val loss 0.0000 acc 1.0000 | lr 2.5e-04 | 55s
+epoch 29/30 | train loss 0.0102 acc 0.9977 | val loss 0.0000 acc 1.0000 | lr 2.5e-04 | 54s
+epoch 30/30 | train loss 0.0095 acc 0.9979 | val loss 0.0000 acc 1.0000 | lr 2.5e-04 | 54s
+{
+  "cfg": {
+    "epochs": 30,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.5,
+    "augment": true,
+    "use_bn": true,
+    "width": 32,
+    "patience": 6,
+    "seed": 42,
+    "tag": "final"
+  },
+  "best_val_acc": 1.0,
+  "best_val_loss": 1.2527150015425259e-05,
+  "best_epoch": 28,
+  "epochs_run": 30,
+  "elapsed_sec": 1504.3,
+  "n_params": 875128
+}

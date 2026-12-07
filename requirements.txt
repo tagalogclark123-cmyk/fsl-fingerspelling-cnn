@@ -1,0 +1,12 @@
+# Building the book (what GitHub Actions installs)
+jupyter-book>=1.0,<2
+
+# Running the code (data prep, training, evaluation)
+# Install PyTorch from https://pytorch.org for your platform; CPU build is enough.
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn>=0.13

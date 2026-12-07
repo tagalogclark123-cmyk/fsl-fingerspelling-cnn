@@ -1,0 +1,22 @@
+{
+  "cfg": {
+    "epochs": 8,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.0,
+    "augment": false,
+    "use_bn": false,
+    "width": 32,
+    "noise": 0.0,
+    "patience": 100,
+    "seed": 42,
+    "tag": "plain"
+  },
+  "best_val_acc": 1.0,
+  "best_val_loss": 0.00017016915493142944,
+  "best_epoch": 7,
+  "epochs_run": 8,
+  "elapsed_sec": 909.6,
+  "n_params": 874232
+}

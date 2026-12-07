@@ -1,0 +1,10 @@
+{
+  "n_sampled": 2000,
+  "rms_threshold_near_copy": 0.05,
+  "val_median_rms": 0.0161,
+  "test_median_rms": 0.0869,
+  "val_frac_near_copy": 0.9585,
+  "test_frac_near_copy": 0.1195,
+  "val_1nn_label_agreement": 0.998,
+  "test_1nn_label_agreement": 0.8225
+}

@@ -1,0 +1,13 @@
+
+===== retraining plain CNN (ablation row A) =====
+epoch 01/8 | train loss 1.3111 acc 0.5930 | val loss 0.2750 acc 0.9041 | lr 1.0e-03 | 167s
+epoch 02/8 | train loss 0.0765 acc 0.9758 | val loss 0.0333 acc 0.9905 | lr 1.0e-03 | 180s
+epoch 03/8 | train loss 0.0109 acc 0.9973 | val loss 0.0020 acc 1.0000 | lr 1.0e-03 | 104s
+epoch 04/8 | train loss 0.0164 acc 0.9954 | val loss 0.0325 acc 0.9876 | lr 1.0e-03 | 95s
+epoch 05/8 | train loss 0.0131 acc 0.9963 | val loss 0.0035 acc 0.9998 | lr 1.0e-03 | 105s
+epoch 06/8 | train loss 0.0117 acc 0.9966 | val loss 0.0006 acc 1.0000 | lr 1.0e-03 | 93s
+epoch 07/8 | train loss 0.0002 acc 1.0000 | val loss 0.0002 acc 1.0000 | lr 1.0e-03 | 82s
+epoch 08/8 | train loss 0.0001 acc 1.0000 | val loss 0.0002 acc 1.0000 | lr 1.0e-03 | 83s
+plain test accuracy 0.9379531511433352
+
+===== final configuration + noise augmentation =====

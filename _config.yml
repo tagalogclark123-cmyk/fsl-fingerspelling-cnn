@@ -1,0 +1,40 @@
+# Jupyter Book configuration
+# Build locally:  jupyter-book build .
+# Published to GitHub Pages by .github/workflows/deploy.yml
+
+title: "Reading Hands: FSL Fingerspelling Recognition with a CNN"
+author: "Group 2: Clark James Tagalog, Arcel Joy Bacuetes, Althea Jade Panilag, Edrian Jugan, Zynea Elizabeth Balistoy"
+copyright: "2026"
+only_build_toc_files: true
+
+# Notebooks are stored with their outputs (they were run once after training),
+# so the online build does not need PyTorch or the dataset.
+execute:
+  execute_notebooks: "off"
+
+bibtex_bibfiles:
+  - references.bib
+
+parse:
+  myst_enable_extensions:
+    - dollarmath
+    - amsmath
+    - colon_fence
+    - deflist
+    - html_image
+
+repository:
+  url: https://github.com/tagalogclark123-cmyk/fsl-fingerspelling-cnn
+  path_to_book: ""
+  branch: main
+
+html:
+  use_repository_button: true
+  use_issues_button: true
+  home_page_in_navbar: true
+  announcement: ""
+
+sphinx:
+  config:
+    html_show_copyright: false
+    html_last_updated_fmt: "%B %d, %Y"

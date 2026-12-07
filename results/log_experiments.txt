@@ -1,0 +1,68 @@
+
+===== A_plain (Ablation) {'use_bn': False, 'dropout': 0.0, 'augment': False} =====
+epoch 01/8 | train loss 1.3111 acc 0.5930 | val loss 0.2750 acc 0.9041 | lr 1.0e-03 | 102s
+epoch 02/8 | train loss 0.0765 acc 0.9758 | val loss 0.0333 acc 0.9905 | lr 1.0e-03 | 100s
+epoch 03/8 | train loss 0.0109 acc 0.9973 | val loss 0.0020 acc 1.0000 | lr 1.0e-03 | 104s
+epoch 04/8 | train loss 0.0164 acc 0.9954 | val loss 0.0325 acc 0.9876 | lr 1.0e-03 | 26s
+epoch 05/8 | train loss 0.0131 acc 0.9963 | val loss 0.0035 acc 0.9998 | lr 1.0e-03 | 22s
+epoch 06/8 | train loss 0.0117 acc 0.9966 | val loss 0.0006 acc 1.0000 | lr 1.0e-03 | 22s
+epoch 07/8 | train loss 0.0002 acc 1.0000 | val loss 0.0002 acc 1.0000 | lr 1.0e-03 | 23s
+epoch 08/8 | train loss 0.0001 acc 1.0000 | val loss 0.0002 acc 1.0000 | lr 1.0e-03 | 22s
+{'tag': 'A_plain', 'group': 'Ablation', 'batchnorm': False, 'dropout': 0.0, 'augment': False, 'lr': 0.001, 'best_val_acc': 1.0, 'best_val_loss': 0.00017, 'best_epoch': 7, 'final_train_acc': 1.0, 'test_acc': 0.938, 'val_test_gap': 0.062, 'elapsed_sec': 420.7}
+
+===== B_+batchnorm (Ablation) {'use_bn': True, 'dropout': 0.0, 'augment': False} =====
+epoch 01/8 | train loss 0.2508 acc 0.9586 | val loss 0.0071 acc 1.0000 | lr 1.0e-03 | 27s
+epoch 02/8 | train loss 0.0037 acc 1.0000 | val loss 0.0022 acc 1.0000 | lr 1.0e-03 | 27s
+epoch 03/8 | train loss 0.0017 acc 1.0000 | val loss 0.0013 acc 1.0000 | lr 1.0e-03 | 27s
+epoch 04/8 | train loss 0.0011 acc 1.0000 | val loss 0.0009 acc 1.0000 | lr 1.0e-03 | 27s
+epoch 05/8 | train loss 0.0008 acc 1.0000 | val loss 0.0007 acc 1.0000 | lr 1.0e-03 | 27s
+epoch 06/8 | train loss 0.0007 acc 1.0000 | val loss 0.0006 acc 1.0000 | lr 1.0e-03 | 26s
+epoch 07/8 | train loss 0.0006 acc 1.0000 | val loss 0.0006 acc 1.0000 | lr 1.0e-03 | 27s
+epoch 08/8 | train loss 0.0006 acc 1.0000 | val loss 0.0005 acc 1.0000 | lr 1.0e-03 | 26s
+{'tag': 'B_+batchnorm', 'group': 'Ablation', 'batchnorm': True, 'dropout': 0.0, 'augment': False, 'lr': 0.001, 'best_val_acc': 1.0, 'best_val_loss': 0.00053, 'best_epoch': 8, 'final_train_acc': 1.0, 'test_acc': 0.9558, 'val_test_gap': 0.0442, 'elapsed_sec': 213.1}
+
+===== C_+dropout (Ablation) {'use_bn': True, 'dropout': 0.5, 'augment': False} =====
+epoch 01/8 | train loss 0.6679 acc 0.8566 | val loss 0.0341 acc 0.9981 | lr 1.0e-03 | 32s
+epoch 02/8 | train loss 0.0484 acc 0.9972 | val loss 0.0043 acc 1.0000 | lr 1.0e-03 | 31s
+epoch 03/8 | train loss 0.0173 acc 0.9994 | val loss 0.0013 acc 1.0000 | lr 1.0e-03 | 31s
+epoch 04/8 | train loss 0.0105 acc 0.9996 | val loss 0.0005 acc 1.0000 | lr 1.0e-03 | 63s
+epoch 05/8 | train loss 0.0062 acc 0.9999 | val loss 0.0003 acc 1.0000 | lr 1.0e-03 | 60s
+epoch 06/8 | train loss 0.0045 acc 1.0000 | val loss 0.0003 acc 1.0000 | lr 1.0e-03 | 64s
+epoch 07/8 | train loss 0.0042 acc 1.0000 | val loss 0.0001 acc 1.0000 | lr 1.0e-03 | 61s
+epoch 08/8 | train loss 0.0028 acc 1.0000 | val loss 0.0001 acc 1.0000 | lr 1.0e-03 | 61s
+{'tag': 'C_+dropout', 'group': 'Ablation', 'batchnorm': True, 'dropout': 0.5, 'augment': False, 'lr': 0.001, 'best_val_acc': 1.0, 'best_val_loss': 0.0001, 'best_epoch': 8, 'final_train_acc': 1.0, 'test_acc': 0.9803, 'val_test_gap': 0.0197, 'elapsed_sec': 403.3}
+
+===== D_+augment (Ablation) {'use_bn': True, 'dropout': 0.5, 'augment': True} =====
+epoch 01/8 | train loss 1.3776 acc 0.6026 | val loss 0.2571 acc 0.9578 | lr 1.0e-03 | 81s
+epoch 02/8 | train loss 0.4032 acc 0.8926 | val loss 0.0576 acc 0.9925 | lr 1.0e-03 | 77s
+epoch 03/8 | train loss 0.2171 acc 0.9400 | val loss 0.0138 acc 0.9995 | lr 1.0e-03 | 39s
+epoch 04/8 | train loss 0.1488 acc 0.9582 | val loss 0.0159 acc 0.9971 | lr 1.0e-03 | 38s
+epoch 05/8 | train loss 0.1175 acc 0.9679 | val loss 0.0079 acc 1.0000 | lr 1.0e-03 | 111s
+epoch 06/8 | train loss 0.0889 acc 0.9749 | val loss 0.0086 acc 0.9981 | lr 1.0e-03 | 128s
+epoch 07/8 | train loss 0.0717 acc 0.9792 | val loss 0.0113 acc 0.9964 | lr 1.0e-03 | 107s
+epoch 08/8 | train loss 0.0611 acc 0.9829 | val loss 0.0018 acc 1.0000 | lr 1.0e-03 | 37s
+{'tag': 'D_+augment', 'group': 'Ablation', 'batchnorm': True, 'dropout': 0.5, 'augment': True, 'lr': 0.001, 'best_val_acc': 1.0, 'best_val_loss': 0.00176, 'best_epoch': 8, 'final_train_acc': 0.9829, 'test_acc': 0.9953, 'val_test_gap': 0.0047, 'elapsed_sec': 618.3}
+
+===== LR_1e-2 (Learning rate) {'use_bn': True, 'dropout': 0.5, 'augment': True, 'lr': 0.01} =====
+epoch 01/8 | train loss 1.0025 acc 0.6727 | val loss 0.1537 acc 0.9415 | lr 1.0e-02 | 39s
+epoch 02/8 | train loss 0.2773 acc 0.9040 | val loss 0.1281 acc 0.9551 | lr 1.0e-02 | 38s
+epoch 03/8 | train loss 0.2018 acc 0.9293 | val loss 0.5734 acc 0.8238 | lr 1.0e-02 | 38s
+epoch 04/8 | train loss 0.1642 acc 0.9439 | val loss 0.0109 acc 0.9988 | lr 1.0e-02 | 39s
+epoch 05/8 | train loss 0.1571 acc 0.9470 | val loss 0.0366 acc 0.9937 | lr 1.0e-02 | 42s
+epoch 06/8 | train loss 0.1305 acc 0.9567 | val loss 0.0162 acc 0.9944 | lr 1.0e-02 | 78s
+epoch 07/8 | train loss 0.1367 acc 0.9540 | val loss 0.0048 acc 0.9995 | lr 1.0e-02 | 77s
+epoch 08/8 | train loss 0.1167 acc 0.9620 | val loss 0.0038 acc 0.9998 | lr 1.0e-02 | 77s
+{'tag': 'LR_1e-2', 'group': 'Learning rate', 'batchnorm': True, 'dropout': 0.5, 'augment': True, 'lr': 0.01, 'best_val_acc': 0.9998, 'best_val_loss': 0.00378, 'best_epoch': 8, 'final_train_acc': 0.962, 'test_acc': 0.9996, 'val_test_gap': 0.0002, 'elapsed_sec': 426.1}
+
+===== LR_1e-4 (Learning rate) {'use_bn': True, 'dropout': 0.5, 'augment': True, 'lr': 0.0001} =====
+epoch 01/8 | train loss 2.6612 acc 0.2325 | val loss 1.6696 acc 0.6675 | lr 1.0e-04 | 74s
+epoch 02/8 | train loss 1.8009 acc 0.5052 | val loss 1.0560 acc 0.8189 | lr 1.0e-04 | 74s
+epoch 03/8 | train loss 1.3776 acc 0.6291 | val loss 0.6763 acc 0.8886 | lr 1.0e-04 | 77s
+epoch 04/8 | train loss 1.0754 acc 0.7173 | val loss 0.4722 acc 0.9289 | lr 1.0e-04 | 75s
+epoch 05/8 | train loss 0.8717 acc 0.7769 | val loss 0.3424 acc 0.9553 | lr 1.0e-04 | 72s
+epoch 06/8 | train loss 0.7100 acc 0.8251 | val loss 0.2354 acc 0.9723 | lr 1.0e-04 | 74s
+epoch 07/8 | train loss 0.5860 acc 0.8626 | val loss 0.1688 acc 0.9854 | lr 1.0e-04 | 75s
+epoch 08/8 | train loss 0.4904 acc 0.8826 | val loss 0.1281 acc 0.9900 | lr 1.0e-04 | 49s
+{'tag': 'LR_1e-4', 'group': 'Learning rate', 'batchnorm': True, 'dropout': 0.5, 'augment': True, 'lr': 0.0001, 'best_val_acc': 0.99, 'best_val_loss': 0.12808, 'best_epoch': 8, 'final_train_acc': 0.8826, 'test_acc': 0.9562, 'val_test_gap': 0.0338, 'elapsed_sec': 570.5}
+
+DONE
