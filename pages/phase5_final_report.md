@@ -163,6 +163,14 @@ As a post-hoc follow-up, designed after seeing these results and so reported sep
 3. **Compute.** CPU-only training slowed severalfold on battery power. We shortened the experiments to 8 epochs, logged time per epoch, and enabled flush-to-zero for denormal floats as a precaution.
 4. **Data for the actual target language.** The best-documented FSL alphabet dataset requires an approved request {cite}`inthewild_fsl`, and the FSL collections that can be downloaded right away (on Roboflow Universe) do not document their size, labeling or quality.
 
+### 4.8 Possible improvements
+
+1. **Data from Filipino signers.** The In-The-Wild FSL Alphabet Dataset (8,100 images, 100 participants) {cite}`inthewild_fsl` would replace the American stand-in. With that many participants, validation could be split by signer, which would remove the near-duplicate problem at its source.
+2. **Wider augmentation.** Noise augmentation already worked (Section 4.6). Larger rotations, blur and background replacement would target the weaknesses that remain.
+3. **Several seeds per experiment.** Every comparison here uses a single run. The learning-rate result in particular needs repeats before we rely on it.
+4. **Hand detection before classification.** Locating and cropping the hand first would leave the classifier less background to attend to (Section 4.5).
+5. **Motion letters and Filipino letters.** J, Z, Ñ and NG need movement or are missing from the data. They would call for video or hand landmarks and a sequence model such as an LSTM or a small transformer.
+
 ## 5. Conclusion and reflection
 
 ### Key findings
