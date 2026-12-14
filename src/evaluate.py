@@ -71,7 +71,7 @@ def confusion_heatmap(cm, title, path):
     fig, ax = plt.subplots(figsize=(10, 8.5))
     sns.heatmap(pct, annot=labels, fmt="", cmap=S.SEQ_CMAP, vmin=0, vmax=100,
                 square=True, linewidths=0.4, linecolor="white",
-                xticklabels=LET, yticklabels=LET, annot_kws={"fontsize": 7},
+                xticklabels=LET, yticklabels=LET, annot_kws={"fontsize": 10},
                 cbar_kws={"label": "% of images of the true letter", "shrink": 0.8}, ax=ax)
     ax.set(xlabel="Predicted letter", ylabel="True letter", title=title)
     ax.tick_params(axis="y", rotation=0)
@@ -236,7 +236,7 @@ def plot_experiments():
     ax.set_yticks([t for t in ax.get_yticks() if t <= 1.0 + 1e-9])
     ax.yaxis.set_major_formatter(plt.matplotlib.ticker.PercentFormatter(1.0, decimals=0))
     ax.set(xlabel="", ylabel="Accuracy", title=f"Ablation study ({ex['epochs']} epochs each, same seed)")
-    sns.move_legend(ax, "lower right", title=None)
+    sns.move_legend(ax, "upper center", bbox_to_anchor=(0.5, -0.1), ncol=2, title=None)
     S.savefig(fig, FIG / "ablation.png")
 
     # --- learning-rate study ---------------------------------------------------

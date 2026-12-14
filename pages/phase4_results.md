@@ -170,7 +170,7 @@ Most confusions fall into groups of similar hand shapes:
 
 ```{figure} figures/misclassified_plain.png
 :name: fig-err-plain
-:width: 60%
+:width: 100%
 
 The plain CNN's six most frequent confusions: a misclassified test image beside a training image of the true and of the predicted letter.
 ```

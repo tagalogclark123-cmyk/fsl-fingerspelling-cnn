@@ -79,21 +79,22 @@ def plot_plain(Xtr, ytr, Xte, yte, pred, final_pred):
     ax.set_ylim(max(0, f_plain.min() - 0.1), 1.02)
     ax.set(xlabel="Letter (sorted by plain-CNN F1)", ylabel="F1 on test set",
            title="Per-letter F1: plain CNN vs final model")
-    sns.move_legend(ax, "lower right", title=None)
+    sns.move_legend(ax, "upper center", bbox_to_anchor=(0.5, -0.16), ncol=2, title=None)
     S.savefig(fig, FIG / "per_class_compare.png")
 
     # examples of the plain model's most common confusions
     top = pairs[:6]
-    fig, axes = plt.subplots(len(top), 3, figsize=(6.8, 2.3 * len(top)))
+    fig, axes = plt.subplots(3, 6, figsize=(13.6, 7.6))   # two confusions per row
+    axes = axes.reshape(-1, 3)
     for r, p in enumerate(top):
         ti, pi = LET.index(p["true"]), LET.index(p["pred"])
         k = np.where((yte == ti) & (pred == pi))[0][0]
         axes[r, 0].imshow(Xte[k], cmap="gray")
-        S.image_axes(axes[r, 0], f"test: true {p['true']} → pred {p['pred']}", fontsize=9.5, color=S.RED)
+        S.image_axes(axes[r, 0], f"test: true {p['true']} → pred {p['pred']}", fontsize=11.5, color=S.RED)
         axes[r, 1].imshow(Xtr[np.where(ytr == ti)[0][0]], cmap="gray")
-        S.image_axes(axes[r, 1], f"a training {p['true']}", fontsize=9.5)
+        S.image_axes(axes[r, 1], f"a training {p['true']}", fontsize=11.5)
         axes[r, 2].imshow(Xtr[np.where(ytr == pi)[0][0]], cmap="gray")
-        S.image_axes(axes[r, 2], f"a training {p['pred']}", fontsize=9.5)
+        S.image_axes(axes[r, 2], f"a training {p['pred']}", fontsize=11.5)
     fig.suptitle("Plain CNN: its six most frequent confusions", y=1.0, fontweight="semibold")
     fig.tight_layout()
     S.savefig(fig, FIG / "misclassified_plain.png")
